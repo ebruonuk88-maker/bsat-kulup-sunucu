@@ -1,0 +1,2 @@
+drwxrwxr-x 2 ebru kulup 4096 Dec  2 16:31 /srv/kulup
+kulup:x:1001:ebru
