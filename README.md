@@ -3,7 +3,7 @@
 Ebru Onuk — Port: 8058
 
 ## Adım 1 — Makineyi tanıma
-İlk olarak makinemde neler var ona baktım. free ile belleğe, df ile diske, nproc ile çekirdek sayısına, ip ile de IP adresime baktım.Çıktıları kanitlar/1-makine.txt dosyasına kaydettim.
+İlk olarak makinemde neler var ona baktım. free ile belleğe, df ile diske, nproc ile çekirdek sayısına, ip ile de IP adresime baktım. Çıktıları kanitlar/1-makine.txt dosyasına kaydettim.
 
 ## Adım 2 — Kulüp klasörü
 kulup diye bir grup açtım ve kendimi bu gruba ekledim. Sonra /srv/kulup klasörünü oluşturdum, sahibini kendim grubunu da kulup yaptım. İzni 775 verdim. Yani ben ve gruptakiler dosya ekleyip silebiliyor, diğerleri sadece okuyabiliyor. Nginx de diğerleri içinde olduğu için sayfayı okuyabiliyor.
